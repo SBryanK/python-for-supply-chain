@@ -12,7 +12,7 @@ Notebooks and handouts for the course. The course ended on 18 December 2026, and
 
 | Folder | What it holds |
 |---|---|
-| `course_home/` | Course outline, setup guide, glossary, SQL guides, course report and certificate |
+| `course_home/` | Course outline, setup guide, glossary, SQL guides, supply chain formulas, course report and certificate |
 | `data/` | The lesson data as a CSV file (pandas) and a SQLite database (SQL), and their description |
 | `work/` | Your own files from Session 6. They stay on your laptop |
 | `week_1_python_basics/` | Sessions 1 and 2: Python basics, loops and functions |
